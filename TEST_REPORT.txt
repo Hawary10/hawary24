@@ -1,0 +1,26 @@
+DAFTARI V27 — branding update and verification report
+
+CHANGES
+- Main PWA icon updated from the supplied round accounting emblem.
+- Daily app icon updated from the supplied daily planner image.
+- In-app branding logo updated to the supplied wide Daftari logo in the main app and included demo copies.
+- Existing LOGO references used by navigation, splash/auth branding, dashboard, account statements, and report/print/share templates now resolve to the new logo asset.
+- Main and daily app palettes updated to navy (#071D49 / #0B2454), gold (#E9A900), white, and light neutral backgrounds.
+- PWA manifests, Android launcher icon, Android status/navigation colors, and service-worker cache versions updated.
+- No application business logic, Firebase configuration, Firestore rules, data schema, account records, calculations, authentication, or permission logic intentionally changed.
+
+STATIC VERIFICATION
+- JavaScript syntax checks passed for all executable inline scripts in index.html and daily-app/index.html.
+- Both PWA manifest JSON files parsed successfully.
+- Every icon referenced by both manifests exists.
+- All generated PNG/JPEG image assets passed image decoding checks.
+- Main and daily service-worker cache versions were incremented; the new logo and daily icon assets are included in their offline core lists.
+
+NOT TESTED IN THIS ENVIRONMENT
+- No live browser visual regression test on Android or desktop.
+- No live Firebase login, account read/write, or cross-device synchronization test.
+- No physical printer/PDF/share workflow test.
+- Android APK was not built in this environment.
+
+IMPORTANT
+Static checks confirm file integrity and syntax only; they do not prove production authentication, synchronization, rendering, printing, or sharing workflows. Deploy to a test URL/device and verify these workflows before replacing the live production version.
